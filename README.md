@@ -119,4 +119,4 @@ A scalable ride-booking platform built with microservices architecture.
 
 - GitHub: https://github.com/truong-devops
 - LinkedIn: your-linkedin
-- Email: your-email
+- Email: vantruong1305.vn@gmail.com
