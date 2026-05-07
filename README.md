@@ -1,12 +1,12 @@
 <div align="center">
 
 ```
-████████╗██████╗ ██╗   ██╗ ██████╗ ███╗   ██╗ ██████╗
-╚══██╔══╝██╔══██╗██║   ██║██╔═══██╗████╗  ██║██╔════╝
-   ██║   ██████╔╝██║   ██║██║   ██║██╔██╗ ██║██║  ███╗
-   ██║   ██╔══██╗██║   ██║██║   ██║██║╚██╗██║██║   ██║
-   ██║   ██║  ██║╚██████╔╝╚██████╔╝██║ ╚████║╚██████╔╝
-   ╚═╝   ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝
+██╗   ██╗ █████╗ ███╗   ██╗    ████████╗██████╗ ██╗   ██╗ ██████╗ ███╗   ██╗ ██████╗
+██║   ██║██╔══██╗████╗  ██║    ╚══██╔══╝██╔══██╗██║   ██║██╔═══██╗████╗  ██║██╔════╝
+██║   ██║███████║██╔██╗ ██║       ██║   ██████╔╝██║   ██║██║   ██║██╔██╗ ██║██║  ███╗
+╚██╗ ██╔╝██╔══██║██║╚██╗██║       ██║   ██╔══██╗██║   ██║██║   ██║██║╚██╗██║██║   ██║
+ ╚████╔╝ ██║  ██║██║ ╚████║       ██║   ██║  ██║╚██████╔╝╚██████╔╝██║ ╚████║╚██████╔╝
+  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝       ╚═╝   ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝
 ```
 
 ### ⚡ DevOps Engineer · Cloud Architect · Automation Fanatic
@@ -79,15 +79,16 @@ philosophy: >
 ![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
 
 ### 💻 Languages & Scripting
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 ### 🗄️ Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
 
 </td>
 </tr>
@@ -97,35 +98,57 @@ philosophy: >
 
 ## `$ git log --oneline --featured`
 
-<div align="center">
+---
 
-### 🚖 Cab Booking Microservices System
+### 🚖 CAB Booking System — Real-Time Ride-Hailing Platform
 
-</div>
+[![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Kafka](https://img.shields.io/badge/Kafka-Event--Driven-231F20?style=flat-square&logo=apachekafka)](https://kafka.apache.org/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Redis](https://img.shields.io/badge/Redis-Geo+Cache-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-Observability-425CC7?style=flat-square&logo=opentelemetry)](https://opentelemetry.io/)
 
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                                                                     │
-│   A production-grade, cloud-native ride-booking platform built      │
-│   with microservices architecture and event-driven design.          │
-│                                                                     │
-│   ✦ Microservices Architecture    ✦ Zero Trust Security Model       │
-│   ✦ Event-Driven Communication    ✦ Real-Time GPS Tracking          │
-│   ✦ AI-Based Driver Matching      ✦ Horizontally Scalable           │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
+> **Production-grade ride-hailing platform** built on a polyglot microservices architecture with event-driven design, sub-second real-time GPS tracking, and Zero Trust security.
+
+**Architecture Highlights:**
+- **13 independent microservices** — each owning its own database (PostgreSQL · MongoDB · Redis)
+- **Apache Kafka** as async event backbone — outbox/inbox pattern for guaranteed delivery and eventual consistency
+- **AI-assisted driver matching** — Redis Geo spatial queries + feature scoring engine with rule-based fallback
+- **Saga choreography** — distributed transactions without 2PC, PSP-agnostic payment flow (VietQR · PayOS)
+- **Real-time WebSocket gateway** — isolates GPS streaming traffic with < 1s driver-to-passenger latency
+- **Full observability stack** — ELK + OpenTelemetry + Tempo + Prometheus + Grafana for logs, traces, and metrics
+- **Zero Trust security** — mTLS-ready, JWT refresh rotation, RBAC, circuit breakers, and idempotency keys throughout
+
+🔗 **[View Repository →](https://github.com/truong-devops/DHHTTT18B-N21-cab-system)**
+
+---
+
+### 🛍️ Ecommerce Microservices — Cloud-Native Commerce Platform
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-NestJS-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-K3s+Helm-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
+[![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)](https://www.jenkins.io/)
+[![Terraform](https://img.shields.io/badge/Terraform-IaC-623CE4?style=flat-square&logo=terraform&logoColor=white)](https://www.terraform.io/)
+[![Turbo](https://img.shields.io/badge/Turborepo-Monorepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)](https://turbo.build/)
+
+> **Multi-domain commerce monorepo** engineered with a DevOps-first mindset — production deployment pipelines, Kubernetes orchestration, and full observability baked in from day one.
+
+**Architecture Highlights:**
+- **Turborepo monorepo** — unified workspace for backend services, shared contracts (proto/Kafka/OpenAPI), and frontend apps (buyer · seller)
+- **NestJS microservices** — shared runtime library with guards, interceptors, pipes, and config patterns across services
+- **K3s + Helm** — lightweight Kubernetes cluster with Helm chart manifests for reliable, reproducible deployments
+- **Jenkins CI/CD pipelines** — automated build, test, and deployment workflows from commit to production
+- **Infrastructure as Code** — Terraform-provisioned infrastructure, Dockerized environments with compose overrides
+- **Monitoring & logging stack** — centralized observability with metrics, distributed tracing, and log aggregation
+- **Contract-first design** — `shared/` layer enforces strict API contracts consumed by both backend services and frontend
+
+🔗 **[View Repository →](https://github.com/truong-devops/ecommerce-microservices)**
 
 ---
 
 ## `$ kubectl top stats`
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=truong-devops&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=truong-devops&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"/>
-
-</div>
 
 <div align="center">
 
