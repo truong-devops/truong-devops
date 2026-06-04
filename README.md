@@ -57,7 +57,7 @@ I am looking for internship opportunities where I can work with real systems, im
 - Designed a 13-service backend for ride booking, drivers, trips, payments, and supporting workflows.
 - Used Apache Kafka for asynchronous communication between services.
 - Applied database-per-service design, outbox/inbox processing, idempotency handling, and Saga compensation.
-- Built a NextJS frontend for booking actions, trip status tracking, and API data display.
+- Built a ReactJS frontend for booking actions, trip status tracking, and API data display.
 - Containerized the system with Docker Compose and added observability with OpenTelemetry, Prometheus, and Grafana.
 
 🔗 Repository: [github.com/truong-devops/cab-booking-system](https://github.com/truong-devops/cab-booking-system)
@@ -80,7 +80,7 @@ I am looking for internship opportunities where I can work with real systems, im
 
 - Developed Go and NestJS microservices for product, order, inventory, payment, and checkout workflows.
 - Implemented a Kafka-based checkout Saga across order, inventory, and payment services.
-- Built ReactJS frontend screens for user/admin workflows, form handling, API calls, and data rendering.
+- Built NextJS frontend screens for user/admin workflows, form handling, API calls, and data rendering.
 - Created Jenkins and Argo CD pipelines to build, test, scan, and deploy Docker images to Kubernetes.
 - Deployed a production-like environment across VPS nodes using kubeadm, NGINX Ingress/TLS, workload separation, and Prometheus/Grafana monitoring.
 
