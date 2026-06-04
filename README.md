@@ -48,7 +48,7 @@ I am looking for internship opportunities where I can work with real systems, im
 ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-Event--Driven-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![NextJS](https://img.shields.io/badge/NextJS-Frontend-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/ReactJS-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Prometheus](https://img.shields.io/badge/Prometheus-Monitoring-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-Dashboard-F46800?style=flat-square&logo=grafana&logoColor=white)
 
@@ -70,7 +70,7 @@ I am looking for internship opportunities where I can work with real systems, im
 
 ![Go](https://img.shields.io/badge/Go-Microservices-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-Backend-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/ReactJS-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
+![NextJS](https://img.shields.io/badge/NextJS-Frontend-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-Saga%20Flow-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-GitOps-EF7B4D?style=flat-square&logo=argo&logoColor=white)
