@@ -33,7 +33,7 @@ I am looking for internship opportunities where I can work with real systems, im
 | **Frontend** | ReactJS, NextJS, HTML, CSS, JavaScript |
 | **DevOps & CI/CD** | Docker, Docker Compose, Jenkins, GitHub Actions, GitLab CI/CD, Argo CD |
 | **Orchestration** | Kubernetes, K3s, Docker Swarm, NGINX Ingress |
-| **Observability** | Prometheus, Grafana, OpenTelemetry |
+| **Observability** | Prometheus, Grafana |
 | **Data & Messaging** | PostgreSQL, MongoDB, Redis, Apache Kafka |
 | **Tools** | Linux, Git, GitHub, VS Code |
 
