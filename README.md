@@ -35,7 +35,7 @@ I am looking for internship opportunities where I can work with real systems, im
 | **Orchestration** | Kubernetes, Docker Swarm, NGINX Ingress |
 | **Observability** | Prometheus, Grafana |
 | **Data & Messaging** | PostgreSQL, MongoDB, Redis, Apache Kafka |
-| **Tools** | Linux, Git, GitHub |
+| **Tools** | Linux, Git |
 
 ---
 
